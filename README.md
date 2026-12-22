@@ -178,7 +178,7 @@ See `LICENSE` and `CONTENT_LICENSE`.
 
 ## Authors
 
-Demetrios Chiuratto Agourakis, MD
+Demetrios Chiuratto Agourakis
 
 - ORCID: `0009-0001-8671-8878`
 - GitHub: `agourakis82`
